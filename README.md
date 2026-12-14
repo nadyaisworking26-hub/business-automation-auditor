@@ -2,6 +2,8 @@
 
 Рабочий MVP интерактивной диагностики ручных бизнес-процессов. Приложение не использует внешние API: правила, расчёты и данные первой версии работают локально в браузере.
 
+Публичная версия: https://nadyaisworking26-hub.github.io/business-automation-auditor/
+
 ## Запуск
 
 Самый быстрый просмотр без установки — открыть `outputs/auditor-standalone.html` двойным кликом. В нём стили, логика и данные собраны в один файл.
@@ -22,6 +24,8 @@ node scripts/build-standalone.mjs
 ```
 
 Первая команда проверяет справочник процессов, демо-данные, месячные расчёты и целостность автономной версии. Вторая пересобирает `outputs/auditor-standalone.html` и файл для хостинга `outputs/index.html`.
+
+Исходный код: https://github.com/nadyaisworking26-hub/business-automation-auditor
 
 ## Уже реализовано
 
